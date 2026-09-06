@@ -5,46 +5,18 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://miguelacm.es/tools
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: {
-    default: "Imágenes a PDF Online Gratis — JPG PNG WebP",
-    template: "%s | Images to PDF",
-  },
-  description:
-    "Convierte JPG, PNG, WebP a PDF con drag & drop. Ordena las imágenes, elige A4/Letter/tamaño imagen, orientación y márgenes. 100% en el navegador, sin registro.",
-  keywords: [
-    "imágenes a pdf online gratis",
-    "convertir fotos a pdf",
-    "jpg a pdf online",
-    "png a pdf gratis",
-    "webp a pdf convertidor",
-    "images to pdf free",
-    "convert photos to pdf",
-    "jpg to pdf online",
-    "merge images into pdf",
-    "crear pdf desde imágenes",
-  ],
+  title: { default: "Images to PDF — Free Online Tool", template: "%s | Images to PDF" },
+  description: "Convert JPG, PNG, WebP and more to PDF. Drag & drop to reorder, A4/Letter size, margins.",
   authors: [{ name: "Miguel Ángel Colorado Marin", url: "https://miguelacm.es" }],
   creator: "Miguel Ángel Colorado Marin",
-  openGraph: {
-    title: "Imágenes a PDF Online Gratis — JPG PNG WebP",
-    description:
-      "Convierte JPG, PNG, WebP a PDF con drag & drop. Ordena, elige tamaño de página y genera el PDF. Sin registro. Por MACM.",
-    url: SITE_URL,
-    siteName: "Images to PDF — MACM",
-    type: "website",
-    locale: "es_ES",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Imágenes a PDF Online Gratis",
-    description: "Convierte JPG, PNG, WebP a PDF. Sin registro. Por MACM · miguelacm.es",
-  },
+  openGraph: { title: "Images to PDF — Free Online Tool", description: "Convert JPG, PNG, WebP and more to PDF. Drag & drop to reorder, A4/Letter size, margins.", url: SITE_URL, siteName: "Images to PDF — MACM", type: "website" },
+  twitter: { card: "summary_large_image", title: "Images to PDF — Free Online Tool", description: "Convert JPG, PNG, WebP and more to PDF. Drag & drop to reorder, A4/Letter size, margins." },
   robots: { index: true, follow: true },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="en">
       <head>
         <link rel="author" href="https://miguelacm.es" />
         <meta name="author" content="Miguel Ángel Colorado Marin" />
@@ -53,24 +25,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="antialiased">
         {children}
         <footer className="pb-8 text-center text-xs text-text-muted/40">
-          ⚡ por{" "}
-          <a
-            href="https://miguelacm.es"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            MACM · miguelacm.es
-          </a>
+          ⚡ by{" "}
+          <a href="https://miguelacm.es" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">MACM · miguelacm.es</a>
           {" · "}
-          <a
-            href="https://github.com/m-a-c-m/ImagesToPDF"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline"
-          >
-            Código abierto
-          </a>
+          <a href="https://github.com/m-a-c-m/ImagesToPDF" target="_blank" rel="noopener noreferrer" className="text-text-muted/60 transition-colors hover:text-text-muted underline-offset-2 hover:underline">Open source</a>
         </footer>
       </body>
     </html>
